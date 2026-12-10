@@ -66,7 +66,6 @@ MIDDLEWARE = [
     # Mensajes y UI
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
-   
 ]
 
 # =====================================================
@@ -171,8 +170,8 @@ EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
 EMAIL_HOST = "smtp.gmail.com"
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = "La Ecuacion"
-EMAIL_HOST_PASSWORD = "tzzettqfwnkvbnaq" 
+EMAIL_HOST_USER = "benitoandrescalle035@gmail.com"
+EMAIL_HOST_PASSWORD = "yrthwqdpvuwtdplf"
 
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
 
@@ -250,7 +249,9 @@ DOS_UMBRAL_BLOQUEO = 0.8
 DOS_WARN_RATIO = 0.75
 DOS_WARN_MIN_SCORE = 0.20
 DOS_WARN_MIN_REQ = 10
-DOS_TRUSTED_IPS = ["127.0.0.1", ]
+DOS_TRUSTED_IPS = [
+    "127.0.0.1",
+]
 
 DOS_WARN_RATE_RATIO = 0.75
 DOS_WARN_MIN_SCORE = 0.12
@@ -263,12 +264,16 @@ DOS_DEFENSE_HASH = "SHA256"
 # -----------------------
 # SQL Injection Defense
 # -----------------------
-SQLI_DEFENSE_TRUSTED_IPS = ["127.0.0.1", ]
+SQLI_DEFENSE_TRUSTED_IPS = [
+    "127.0.0.1",
+]
 
 # -----------------------
 # XSS Defense
 # -----------------------
-XSS_DEFENSE_TRUSTED_IPS = ["127.0.0.1", ]
+XSS_DEFENSE_TRUSTED_IPS = [
+    "127.0.0.1",
+]
 XSS_DEFENSE_SANITIZE_INPUT = False
 XSS_DEFENSE_BLOCK = True
 XSS_DEFENSE_EXCLUDED_PATHS = ["/health", "/internal"]
@@ -276,7 +281,9 @@ XSS_DEFENSE_EXCLUDED_PATHS = ["/health", "/internal"]
 # -----------------------
 # CSRF Defense
 # -----------------------
-CSRF_DEFENSE_TRUSTED_IPS = ["127.0.0.1", ]
+CSRF_DEFENSE_TRUSTED_IPS = [
+    "127.0.0.1",
+]
 CSRF_DEFENSE_BLOCK = True
 CSRF_DEFENSE_LOG = True
 

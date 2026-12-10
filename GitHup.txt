@@ -49,7 +49,7 @@ git checkout -b Produccion
 ```bash
 git status
 git add .
-git commit -m "mover posicion"
+git commit -m "correcion correo"
 git push origin Produccion
 ```
 
