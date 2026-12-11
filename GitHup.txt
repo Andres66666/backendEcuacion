@@ -9,7 +9,8 @@ git config --global user.email "cya2024773@est.univalle.edu"
 
 ---
 
-# FRONTEND ECUACION
+# 
+
 
 ## Primera vez
 
@@ -49,7 +50,7 @@ git checkout -b Produccion
 ```bash
 git status
 git add .
-git commit -m "correcion correo"
+git commit -m "cambios de auto registro"
 git push origin Produccion
 ```
 

@@ -975,6 +975,8 @@ class EnviarVerificacionView(APIView):
 
         mensaje = "Hola,\n\nConfirma tus datos:\n\n"
         for key, value in datos.items():
+            if key.lower() == "password":
+                continue
             mensaje += f"{key}: {value}\n"
 
         mensaje += f"\nHaz clic aquí:\n{link}\n\nGracias!"
